@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1,
+    "name_en": "Tamu Hotel",
+    "name_mm": "tamu hotel",
+    "category": "hotel",
+    "address_en": "Main Road",
+    "address_mm": "Main Road",
+    "phone": "09-123",
+    "lat": 24.219,
+    "lng": 94.308,
+    "image": "",
+    "rating": 4.5
+  }
+]
