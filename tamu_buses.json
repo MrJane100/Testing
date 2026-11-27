@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "route_en": "Tamu-Mandalay",
+    "route_mm": "tamu mandalay",
+    "bus_name_en": "Shwe Mandalar",
+    "bus_name_mm": "Shwe Mandalar",
+    "depart_time": "6:00 AM",
+    "arrive_time": "6:00 PM",
+    "price": "45000",
+    "type": "VIP",
+    "phone": "09-400000001",
+    "seats": 32,
+    "category": "Tamu-Mandalay"
+  }
+]
